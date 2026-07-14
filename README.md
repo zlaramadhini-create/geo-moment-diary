@@ -36,7 +36,7 @@ Mobile application developed for the *Final Semester Examination (UAS)* of the *
 
 ## 📄 Project Report
 
-> https://drive.google.com/drive/folders/1foOiHCos0ZJbkEgpxG8Tbnw8UVyNp0af?usp=drive_link
+> https://github.com/zlaramadhini-create/geo-moment-diary/blob/main/README.md
 
 ## 📂 GitHub Repository
 
