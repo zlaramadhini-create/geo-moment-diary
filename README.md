@@ -1,50 +1,45 @@
-# Welcome to your Expo app 👋
+📍 Geo Moment Diary
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Mobile application developed for the *Final Semester Examination (UAS)* of the *Mobile Programming* course.
 
-## Get started
+👩‍🎓 Student
 
-1. Install dependencies
+- *Name:* Nazla Ramadhini Atmaja
+- *Course:* Mobile Programming (Pemrograman Perangkat Bergerak)
+- *Assignment:* Final Semester Examination (UAS)
 
-   ```bash
-   npm install
-   ```
+✨ Features
 
-2. Start the app
+- Create, Read, Update, Delete (CRUD)
+- SQLite Database
+- Camera Integration
+- Photo Preview
+- GPS Location
+- Google Maps Marker
+- Category Filter
+- Splash Screen
 
-   ```bash
-   npx expo start
-   ```
+🛠️ Technologies
 
-In the output, you'll find options to open the app in a
+- React Native
+- Expo SDK 54
+- TypeScript
+- Expo Router
+- Expo SQLite
+- Expo Image Picker
+- Expo Location
+- React Native Maps
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+🎥 Demo Video
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+> https://youtube.com/shorts/I6Nc-jnO8gs?si=WPfyU8uD-1ESJDQ0
 
-## Get a fresh project
+## 📄 Project Report
 
-When you're ready, run:
+> https://drive.google.com/drive/folders/1foOiHCos0ZJbkEgpxG8Tbnw8UVyNp0af?usp=drive_link
 
-```bash
-npm run reset-project
-```
+## 📂 GitHub Repository
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+https://github.com/zlaramadhini-create/geo-moment-diary
 
-## Learn more
 
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
