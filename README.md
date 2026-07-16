@@ -1,23 +1,22 @@
 📍 Geo Moment Diary
 
-Mobile application developed for the *Final Semester Examination (UAS)* of the *Mobile Programming* course.
+Geo Moment Diary is an Android mobile application developed as the Final Semester Examination (UAS) project for the Mobile Programming course. The application allows users to save memorable moments along with photos and location information.
 
 👩‍🎓 Student
 
-- *Name:* Nazla Ramadhini Atmaja
-- *Course:* Mobile Programming (Pemrograman Perangkat Bergerak)
-- *Assignment:* Final Semester Examination (UAS)
+Name: Nazla Ramadhini Atmaja
+Course: Mobile Programming (Pemrograman Perangkat Bergerak)
+Assignment: Final Semester Examination (UAS)
 
 ✨ Features
 
 - Create, Read, Update, Delete (CRUD)
-- SQLite Database
+- SQLite Local Database
 - Camera Integration
 - Photo Preview
-- GPS Location
-- Google Maps Marker
+- GPS Location Detection
+- Google Maps Integration
 - Category Filter
-- Splash Screen
 
 🛠️ Technologies
 
@@ -34,12 +33,12 @@ Mobile application developed for the *Final Semester Examination (UAS)* of the *
 
 > https://youtube.com/shorts/I6Nc-jnO8gs?si=WPfyU8uD-1ESJDQ0
 
-## 📄 Project Report
+📄 Project Report(PDF)
 
-> https://drive.google.com/drive/folders/1foOiHCos0ZJbkEgpxG8Tbnw8UVyNp0af
+> https://drive.google.com/file/d/1UuuVDJGcUJh41LK_9zAsL10yyfc0W6sr/view?usp=sharing
 
-## 📂 GitHub Repository
+📂 GitHub Repository
 
-https://github.com/zlaramadhini-create/geo-moment-diary
+> https://github.com/zlaramadhini-create/geo-moment-diary
 
 
